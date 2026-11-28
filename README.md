@@ -66,7 +66,7 @@ I enjoy developing practical applications, exploring machine learning models, an
       <p><code>Kotlin</code> <code>Python</code> <code>FastAPI</code> <code>YOLO</code> <code>OpenAI API</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 MoneyTrack</h3>
+      <h3>💰 <a href="https://github.com/prapaporn-tac/money-track">MoneyTrack</a></h3>
       <p>An Android application for personal income and expense tracking with Firebase integration.</p>
       <p><code>Kotlin</code> <code>Android</code> <code>Firebase</code></p>
     </td>
