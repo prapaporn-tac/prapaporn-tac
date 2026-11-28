@@ -1,4 +1,4 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&text=Prapaporn%20Tachan&fontColor=4A3B5C&fontSize=44&fontAlignY=36&desc=Computer%20Science%20Student&descAlignY=56&descSize=18" width="100%" alt="Prapaporn Tachan, Computer Science Student" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Hi+there!+Welcome+to+my+profile;Software+Development;Backend+Engineering;AI+%26+Machine+Learning" alt="Software Development, Backend Engineering, AI and Machine Learning" /> <br/>
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&text=Prapaporn%20Tachan&fontColor=4A3B5C&fontSize=44&fontAlignY=36&desc=Computer%20Science%20Student&descAlignY=56&descSize=18" width="100%" alt="Prapaporn Tachan, Computer Science Student" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Hi+there!+Welcome+to+my+profile+%F0%9F%8C%B7;Software+Development;Backend+Engineering;AI+%26+Machine+Learning" alt="Software Development, Backend Engineering, AI and Machine Learning" /> <br/>
 
 <a href="mailto:papapon08@gmail.com"><img src="https://img.shields.io/badge/Email-FFC8DD?style=for-the-badge&logo=gmail&logoColor=4A3B5C" alt="Email" /></a> <a href="https://github.com/prapaporn-tac"><img src="https://img.shields.io/badge/GitHub-CDB4DB?style=for-the-badge&logo=github&logoColor=4A3B5C" alt="GitHub" /></a>
 
@@ -9,51 +9,51 @@ I'm a third-year Computer Science student at Kasetsart University, Sriracha Camp
 
 I enjoy developing practical applications, exploring machine learning models, and solving problems through software engineering.
 
-Tech Stack
+🎀 Tech Stack
 
-Programming Languages
+💻 Programming Languages
 
 Show Image Show Image Show Image Show Image
 
-Backend Development
+⚙️ Backend Development
 
 Show Image Show Image
 
-Mobile Development
+📱 Mobile Development
 
 Show Image Show Image Show Image
 
-AI & Machine Learning
+🧠 AI & Machine Learning
 
 Show Image Show Image Show Image Show Image
 
-Database
+🗄️ Database
 
 Show Image Show Image Show Image
 
-Tools
+🧰 Tools
 
 Show Image Show Image Show Image
 
-Featured Projects
-<table> <tr> <td width="50%" valign="top"> <h3><a href="https://github.com/prapaporn-tac/thai-fda-supplement-checker">Thai FDA Supplement Checker</a></h3> <p>An Android application for Thai FDA dietary supplement verification using YOLO object detection and AI-powered text extraction.</p> <p><code>Kotlin</code> <code>Python</code> <code>FastAPI</code> <code>YOLO</code> <code>OpenAI API</code></p> </td> <td width="50%" valign="top"> <h3><a href="https://github.com/prapaporn-tac/money-track">MoneyTrack</a></h3> <p>An Android application for personal income and expense tracking with Firebase integration.</p> <p><code>Kotlin</code> <code>Android</code> <code>Firebase</code></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3>Chinese Brush Stroke Prediction</h3> <p>A deep learning project focused on brush-stroke thickness prediction using temporal modeling architectures.</p> <p><code>Python</code> <code>TensorFlow/Keras</code> <code>TCN</code> <code>Attention</code></p> </td> <td width="50%" valign="top"> <h3>Bark Image Classification</h3> <p>A model experimentation project comparing deep learning architectures for bark image classification.</p> <p><code>Python</code> <code>PyTorch</code> <code>ResNet</code> <code>EfficientNet</code> <code>ConvNeXt</code> <code>DeiT</code> <code>Swin Transformer</code></p> </td> </tr> <tr> <td colspan="2" valign="top"> <h3>AI-Powered Quality Inspection System</h3> <p>A team project focused on designing an AI-powered quality inspection system, including defect analysis, knowledge retention, and ROI estimation.</p> <p><b>Role:</b> Team Facilitator &amp; Synthesis Lead</p> </td> </tr> </table>
-Experience
+✨ Featured Projects
+<table> <tr> <td width="50%" valign="top"> <h3>💊 <a href="https://github.com/prapaporn-tac/thai-fda-supplement-checker">Thai FDA Supplement Checker</a></h3> <p>An Android application for Thai FDA dietary supplement verification using YOLO object detection and AI-powered text extraction.</p> <p><code>Kotlin</code> <code>Python</code> <code>FastAPI</code> <code>YOLO</code> <code>OpenAI API</code></p> </td> <td width="50%" valign="top"> <h3>💰 <a href="https://github.com/prapaporn-tac/money-track">MoneyTrack</a></h3> <p>An Android application for personal income and expense tracking with Firebase integration.</p> <p><code>Kotlin</code> <code>Android</code> <code>Firebase</code></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3>🖌️ Chinese Brush Stroke Prediction</h3> <p>A deep learning project focused on brush-stroke thickness prediction using temporal modeling architectures.</p> <p><code>Python</code> <code>TensorFlow/Keras</code> <code>TCN</code> <code>Attention</code></p> </td> <td width="50%" valign="top"> <h3>🌳 Bark Image Classification</h3> <p>A model experimentation project comparing deep learning architectures for bark image classification.</p> <p><code>Python</code> <code>PyTorch</code> <code>ResNet</code> <code>EfficientNet</code> <code>ConvNeXt</code> <code>DeiT</code> <code>Swin Transformer</code></p> </td> </tr> <tr> <td colspan="2" valign="top"> <h3>🔍 AI-Powered Quality Inspection System</h3> <p>A team project focused on designing an AI-powered quality inspection system, including defect analysis, knowledge retention, and ROI estimation.</p> <p><b>Role:</b> Team Facilitator &amp; Synthesis Lead</p> </td> </tr> </table>
+🌷 Experience
 
-Teaching Assistant · Kasetsart University
+👩‍🏫 Teaching Assistant · Kasetsart University
 
 Assisted in teaching Microsoft 365 applications.
 Supported classroom activities and student learning.
 
-Private Tutor · Linear Algebra & Statistics
+📐 Private Tutor · Linear Algebra & Statistics
 
 Provided one-on-one tutoring in Linear Algebra and Statistics, including R programming.
-Education
+🎓 Education
 
 Kasetsart University, Sriracha Campus<br/> Bachelor of Science in Computer Science · 2024 – Expected 2027
 
-Let's Connect
+💌 Let's Connect
 
-papapon08@gmail.com<br/> github.com/prapaporn-tac
+📧 papapon08@gmail.com<br/> 🐙 github.com/prapaporn-tac
 
 <div align="center">
 
