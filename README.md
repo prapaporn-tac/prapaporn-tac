@@ -85,7 +85,7 @@ I enjoy developing practical applications, exploring machine learning models, an
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🔍 AI-Powered Quality Inspection System</h3>
+      <h3>🔍 <a href="https://github.com/prapaporn-tac/ai-quality-inspection-system"> AI-Powered Quality Inspection System</a></h3>
       <p>A team project focused on designing an AI-powered quality inspection system, including defect analysis, knowledge retention, and ROI estimation.</p>
       <p><b>Role:</b> Team Facilitator &amp; Synthesis Lead</p>
     </td>
