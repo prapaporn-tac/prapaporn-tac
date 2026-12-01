@@ -17,7 +17,8 @@ Interested in software development, backend engineering, and artificial intellig
 
 - [Thai FDA Supplement Checker](https://github.com/prapaporn-tac/thai-fda-supplement-checker) — Android application for dietary supplement registration verification.
 - [MoneyTrack](https://github.com/prapaporn-tac/money-track) — Personal finance tracking application.
-- [Chinese Brush Stroke Prediction](https://github.com/prapaporn-tac/chinese-brush-stroke-prediction) — TCN model reimplementation for brush-stroke thickness prediction.
+- [Bark Image Classification](https://github.com/prapaporn-tac/bark-image-classification) — Deep learning model experimentation comparing five architectures to classify 15 tree species from bark images.
+- [Chinese Brush Stroke Prediction](https://github.com/prapaporn-tac/chinese-brush-stroke-prediction) — TCN model reimplementation for Chinese brush-stroke thickness prediction.
 - [AI Quality Inspection System](https://github.com/prapaporn-tac/ai-quality-inspection-system) — AI-powered quality inspection system proposal.
 
 ## Education
