@@ -2,6 +2,7 @@
 
 Computer Science student at Kasetsart University, Sriracha Campus.
 GPAX: 3.90 (as of semester 1/2026)
+
 Interested in software development, backend engineering, and artificial intelligence.
 
 ## Technical Skills
